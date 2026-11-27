@@ -22,7 +22,21 @@ Com uma interface limpa e organizada, a aplicação permite acompanhar o fluxo d
 
 Abaixo está o prompt utilizado para orientar a geração/construção deste projeto para a apresentação:
 
-[Cole o seu prompt aqui]
+Atue como um desenvolvedor front-end.
+
+Crie uma aplicação de quadro Kanban simples em um único arquivo HTML, CSS e JavaScript integrado.
+
+Requisitos da aplicação:
+1. Três colunas lado a lado:
+   - "A Fazer" (em vermelho)
+   - "Em Andamento" (com destaque em tom amarelo ou laranja claro)
+   - "Concluído" (com destaque em tom verde claro)
+2. Um campo de texto com botão "Adicionar Tarefa", que insere o card diretamente na coluna "A Fazer".
+3. Cada card deve ter botões simples para mover a tarefa para a coluna seguinte ou excluir.
+4. Design moderno, limpo, responsivo e centralizado na tela.
+
+Formato de saída:
+Entregue apenas o código funcional completo dentro de um único arquivo index.html
 
 
 🚀 Funcionalidades
